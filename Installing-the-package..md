@@ -1,0 +1,17 @@
+# How to install the package?
+
+First, make sure you have Python and Pip installed. 
+Then install the package like this:
+```
+pip install passwordtools-yt
+```
+
+Or, you can build from the source. The easy way to build from source will work with Git.
+Make sure you have Git installed, then run the following command:
+```
+git clone https://github.com/Yair-T/passwordtools.git
+```
+Go to the folder where you downloaded the project, and execute the following command:
+```
+python3 -m build
+```
