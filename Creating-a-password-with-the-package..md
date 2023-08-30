@@ -8,7 +8,7 @@ After that, to generate the password we will execute the `generate()` command fr
 ```
 password: str = PasswordTool.generate()
 ```
-and print:
+And print:
 ```
 print(password)
 ```
