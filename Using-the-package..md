@@ -32,3 +32,10 @@ And print:
 ```
 print(password)
 ```
+
+# How to check password strength?
+
+To check password strength, you need to use `is_strong()` command from the `PasswordTool` class:
+```
+print(PasswordTool.is_strong(password))
+```
